@@ -1,0 +1,145 @@
+@font-face {
+    font-family: 'Cairo';
+    src: url('../fonts/Cairo-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('../fonts/Cairo-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('../fonts/Cairo-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("../assets/images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+table tr.available {
+    background-color: #d4edda;
+}
+
+table tr.closed {
+    background-color: #f8d7da;
+}
+
+button,
+.btn {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 600;
+}
+
+.form-control:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+}
+
+#phone {
+    direction: ltr;
+    text-align: left;
+}
+
+#phone::placeholder {
+    direction: rtl;
+    text-align: right;
+}
+
+table tbody tr {
+    transition: 
+      background-color 0.25s ease,
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+}
+
+table tbody tr:hover {
+    background-color: #eef6f1;
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+/* ===== Mobile UX ===== */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .form-control {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    button,
+    .btn {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    table tbody tr:hover {
+        transform: scale(1.01);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+}
+
+.btn {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    button:active,
+    .btn:active {
+        transform: scale(0.97);
+    }
+}
+
